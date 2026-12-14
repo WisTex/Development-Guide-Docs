@@ -57,6 +57,13 @@ Experimental development guidance for generated APIs, MCP, semantic discovery an
 * [Lookup Discovery](phprunner/lookup-discovery.md)
 * [Codex MCP Integration](phprunner/codex-mcp-integration.md)
 
+### AI Application Integration
+
+Technology-independent patterns for AI-enabled applications.
+
+* [Semantic Discovery Interfaces for AI](ai-integration/semantic-discovery.md)
+* [Testing AI Application Integrations](ai-integration/integration-testing.md)
+
 ## Notes
 
 Framework documents provide curated entry points into larger collections of related documents.
