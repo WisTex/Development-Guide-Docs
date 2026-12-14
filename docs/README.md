@@ -47,6 +47,16 @@ Documentation related to Neuhub themes, addons, widgets, and related projects.
 
 * [Neuhub Directory](neuhub/)
 
+### PHPRunner
+
+Experimental development guidance for generated APIs, MCP, semantic discovery and security.
+
+* [MCP Development](phprunner/mcp-development.md)
+* [API Field Handling](phprunner/api-field-handling.md)
+* [API Security](phprunner/api-security.md)
+* [Lookup Discovery](phprunner/lookup-discovery.md)
+* [Codex MCP Integration](phprunner/codex-mcp-integration.md)
+
 ## Notes
 
 Framework documents provide curated entry points into larger collections of related documents.
