@@ -16,6 +16,12 @@ A generated API may expose stored identifiers without explaining their display l
 
 Retrieve actual values using authorized list operations. Write stored identifiers rather than display labels.
 
+## Multi-select lookups
+
+A lookup mapping identifies the source of choices. It does not establish how a multi-select control encodes a set of values. In the tested PHPRunner 11.4 configuration, multiple numeric IDs were stored in a single text field as `2,5,9`, without spaces. Confirm the format for each control before writing. Compare whole values after splitting the string so that `2` cannot match `12`.
+
+Test the UI and API separately. See [lookup validation and edit behavior](api-field-handling.md#lookup-validation-and-edit-behavior).
+
 ## Limitations
 
 This approach does not resolve manual lists, page-specific overrides, multi-select storage, filters, dependencies or display expressions. Stale lookup metadata may exist for ordinary fields; checking the actual configured control type remains an improvement. A missing mapping is not proof that no lookup exists. The generated describe operation is not a stronger field-level security boundary than the underlying API. Avoid returning inaccessible metadata.
